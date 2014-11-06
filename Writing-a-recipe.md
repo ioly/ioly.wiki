@@ -1,5 +1,3 @@
-# ioly recipes
-===
 It´s realy easy to write your own recipe.
 
 1. [fork](https://github.com/ioly/ioly/fork) ioly [`recipes`](https://github.com/ioly/ioly/tree/master) branch

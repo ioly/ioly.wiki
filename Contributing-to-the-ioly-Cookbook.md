@@ -46,7 +46,7 @@ Once done, commit and push your changes back to Github.
 Test ioly on your target installation. In the example below, we configure ioly to use an [OXID eSales](http://www.oxid-esales.com) installation:
 
 <pre>
-$ curl -O https://raw.githubusercontent.com/ioly/ioly/core/ioly.php;`
+$ curl -O https://raw.githubusercontent.com/ioly/ioly/core/ioly.php;
 $ export IOLY_SYSTEM_BASE=/Users/dh/Sites/488;
 $ export IOLY_SYSTEM_VERSION=4.8;
 $ php ioly.php setcookbookurl http://github.com/<your-username>/ioly/archive/master.zip;

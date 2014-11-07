@@ -3,7 +3,7 @@ It´s realy easy to write your own recipe.
 1. [fork](https://github.com/ioly/ioly/fork) ioly [`recipes`](https://github.com/ioly/ioly/tree/master) branch
 2. create vendor directory (if not exists)
 3. create recipe file
-4. send merge request
+4. send pull request
 
 
 Example

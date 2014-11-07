@@ -59,4 +59,6 @@ $ php ioly.php setcookbookurl http://github.com/<your-username>/ioly/archive/mas
 
 Open your fork in Github and click on Pull-Request to send your changes back to us. We will talk about them with the community and if everything works correctly, merge them into the main cookbook so everyone can use your module.
 
+![Pull request](https://raw.github.com/ioly/ioly/gh-pages/assets/img/contribute-06.png)
+
 ### Wash. Rinse. Repeat! :-)

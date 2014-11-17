@@ -1,6 +1,6 @@
 It´s realy easy to write your own recipe.
 
-1. [fork](https://github.com/ioly/ioly/fork) ioly [`recipes`](https://github.com/ioly/ioly/tree/master) branch
+1. fok ioly master branch ([Contributing to the ioly Cookbook](https://github.com/ioly/ioly/wiki/Contributing-to-the-ioly-cookbook))
 2. create vendor directory (if not exists)
 3. create recipe file
 4. send pull request

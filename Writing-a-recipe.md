@@ -75,11 +75,11 @@ dest | modules/oe/ | string | Destination directory / file
 ##### Hooks (optional)
 Key | Value | Type | Description
 --- | --- | --- | ---
-preinstall | | array | bevor modul installation
- | type | str | alert OT overlay
+preinstall | | array | before / during module download
+ | type | str | alert OR overlay
  | messsage | str | your notification message
  | link | str | information url
-postinstall | | array | bevor modul installation
+postinstall | | array | after module download
  | type | str | alert OR overlay
  | messsage | str | your notification message
  | link | str | information url

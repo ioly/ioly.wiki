@@ -71,6 +71,20 @@ src | source/modules/oe/ | string | Source directory / file (recursive)
 dest | modules/oe/ | string | Destination directory / file
 
 
+
+##### Hooks (optional)
+Key | Value | Type | Description
+--- | --- | --- | ---
+preinstall | | array | bevor modul installation
+ | type | str | alert OT overlay
+ | messsage | str | your notification message
+ | link | str | information url
+postinstall | | array | bevor modul installation
+ | type | str | alert OR overlay
+ | messsage | str | your notification message
+ | link | str | information url
+
+
 More examples
 ---
 Using single mapping file ...
@@ -190,4 +204,57 @@ Using more module directory / file mappings ...
           }
       }
   }
+```
+
+
+Using hooks ...
+``` json
+{
+    "name": "oxid|JSON",
+    "vendor": "shoptimax",
+    "type": "oxid",
+    "license": "GNU",
+    "desc": "REST interface for the OXID eShop using the Tonic PHP framework with AngularJS backend.",
+    "tags": [
+        "backend",
+        "REST",
+        "Tonic",
+        "angularjs"
+    ],
+    "versions": {
+        "1.0.0": {
+            "project": "https://github.com/shoptimax/oxidjson",
+            "url": "https://github.com/shoptimax/oxidjson/archive/master.zip",
+            "supported": [
+                "4.8",
+                "4.7"
+            ],
+            "mapping": [
+                {
+                    "src": "app/",
+                    "dest": "app/"
+                },
+                {
+                    "src": "modules/",
+                    "dest": "modules/"
+                },
+                {
+                    "src": "oxrest/",
+                    "dest": "oxrest/"
+                }
+            ]
+        }
+    },
+    "hooks": {
+        "preinstall": {
+            "type" : "alert",
+            "message": "Thank you for using oxid|json! Have fun with this module :)"
+        },
+        "postinstall": {
+            "type" : "overlay",
+            "message": "Please adjust your .htaccess file and make sure that the required libs are installed!",
+            "link": "https://github.com/shoptimax/oxidjson"
+        }
+    }
+}
 ```

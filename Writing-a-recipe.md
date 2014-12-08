@@ -47,7 +47,7 @@ Documentation
 Key | Value | Type | Description
 --- | --- | --- | ---
 name | PayPal | string | Module name
-vendor | oxid | string | Vendor name (= vendor directory name)
+vendor | oxid | string | Vendor name (= vendor directory name, lowercase, one word)
 type | oxid | string | Application type
 license | GNU | string | License type
 desc | PayPal payment method for checkout. | string | Module description

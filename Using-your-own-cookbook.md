@@ -8,6 +8,8 @@ Since core version 1.1.0 it´s possible to use your own cookbooks.
 3. create zip file from you recipes
 4. add cookbook to module configuration
 
+![ioly oxid cookbooks](https://raw.github.com/ioly/ioly/gh-pages/assets/img/ioly-oxid-cookbooks.png)
+
 ##Good to know
 - you need a vendor directory
 - directory / filenames must be lowercase

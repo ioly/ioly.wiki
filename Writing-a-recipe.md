@@ -1,3 +1,5 @@
+#Introduction 
+
 It´s realy easy to write your own recipe.
 
 1. fok ioly master branch ([Contributing to the ioly Cookbook](https://github.com/ioly/ioly/wiki/Contributing-to-the-ioly-cookbook))
@@ -6,8 +8,7 @@ It´s realy easy to write your own recipe.
 4. send pull request
 
 
-Example
----
+##Example
 ``` json
   {
       "name": "PayPal",
@@ -42,8 +43,7 @@ Example
 ```
 
 
-Documentation
----
+##Documentation
 Key | Value | Type | Description
 --- | --- | --- | ---
 name | PayPal | string | Module name
@@ -55,7 +55,7 @@ tags | frontend, paypal, payment, checkout | array | Module tags
 versions | 3.2.1 | arrray | Module versions (see table below)
 
 
-##### Module versions
+### Module versions
 Key | Value | Type | Description
 --- | --- | --- | ---
 project | https://github.com/OXID-eSales/paypal/tree/v3.2.1 | string | Project / module url
@@ -64,15 +64,14 @@ supported | 4.9, 4.8, 4.7 | array | Support application versions
 mapping | | array | Firectory / file mappgins  (see table below)
 
 
-##### Directory / file mappings
+### Directory / file mappings
 Key | Value | Type | Description
 --- | --- | --- | ---
 src | source/modules/oe/ | string | Source directory / file (recursive)
 dest | modules/oe/ | string | Destination directory / file
 
 
-
-##### Hooks (optional)
+### Hooks (optional)
 Key | Value | Type | Description
 --- | --- | --- | ---
 preinstall | | array | before / during module download
@@ -85,8 +84,7 @@ postinstall | | array | after module download
  | link | str | information url
 
 
-More examples
----
+##More examples
 Using single mapping file ...
 ``` json
   {

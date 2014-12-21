@@ -15,7 +15,10 @@ It´s realy easy to write your own recipe.
       "vendor": "oxid",
       "type": "oxid",
       "license": "GNU",
-      "desc": "PayPal payment method for checkout.",
+      "desc": {
+        "en": "PayPal payment method for checkout.",
+        "de": "PayPal als Zahlart."
+     },
       "tags": [
           "frontend",
           "paypal",
@@ -50,7 +53,7 @@ name | PayPal | string | Module name
 vendor | oxid | string | Vendor name (= vendor directory name, lowercase, one word)
 type | oxid | string | Application type
 license | GNU | string | License type
-desc | PayPal payment method for checkout. | string | Module description
+desc | "en": "modul description" | array | Module description
 tags | frontend, paypal, payment, checkout | array | Module tags
 versions | 3.2.1 | arrray | Module versions (see table below)
 
@@ -92,7 +95,10 @@ Using single mapping file ...
       "vendor": "proudcommerce",
       "type": "oxid",
       "license": "GNU",
-      "desc": "Generated an XML sitemap for OXID eshop.",
+      "desc": {
+        "en": "Generated an XML sitemap for OXID eshop.",
+        "de": "Erzeugt eine XML-Sitemap für den Shop."
+      },
       "tags": [
           "frontend",
           "seo",
@@ -127,7 +133,10 @@ Using more module versions ...
       "vendor": "oxid",
       "type": "oxid",
       "license": "GNU",
-      "desc": "Mobile theme for OXID eshop.",
+      "desc": {
+        "en": "Mobile theme for OXID eshop.",
+        "de": "Mobile Theme für den OXID eShop."
+      },
       "tags": [
           "frontend",
           "mobile",
@@ -172,7 +181,10 @@ Using more module directory / file mappings ...
       "vendor": "marmalade",
       "type": "oxid",
       "license": "unknown",
-      "desc": "TOXID cURL enables you to load dynamic CMS content into your OXID eShop.",
+      "desc": {
+        "en": "TOXID cURL enables you to load dynamic CMS content into your OXID eShop.",
+        "de": "TOXID cURL bietet die Möglichkeit dynamischen CMS Content in den OXID eShop einzubinden"
+      },
       "tags": [
       	"frontend",
           "content",
@@ -212,7 +224,10 @@ Using hooks ...
     "vendor": "shoptimax",
     "type": "oxid",
     "license": "GNU",
-    "desc": "REST interface for the OXID eShop using the Tonic PHP framework with AngularJS backend.",
+    "desc": {
+      "en": "REST interface for the OXID eShop using the Tonic PHP framework with AngularJS backend.",
+      "de": "REST Interface für den OXID eShop."
+    },
     "tags": [
         "backend",
         "REST",

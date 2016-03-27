@@ -94,7 +94,7 @@ All you have to do is use the value "Commercial" for the key "license" in your J
 "license": "Commercial",
 ```
 
-Then, the ioly core will look for an "auth/" folder in the same directory as ioly.php and scan for "<vendor>.json". If such a file is found, the ioly core will read the auth information that is required for the package and try to use it for downloading the requested package. A sample auth JSON file looks like this:
+Then, the ioly core will look for an "auth/" folder in the same directory as ioly.php and scan for "VENDORNAME.json" (e.g. "shoptimax.json"). If such a file is found, the ioly core will read the auth information that is required for the package and try to use it for downloading the requested package. A sample auth JSON file looks like this:
 
 ``` json
 {
@@ -137,6 +137,8 @@ Then, the ioly core will look for an "auth/" folder in the same directory as iol
 As you can see, you can use three different auth types, "basic", "token" or "header". "Basic" auth should be pretty clear, for "token" auth, the parameter and value will be appended to the package URL, e.g. http://www.myvendor.de/downloads/cool-package.zip?private_token=secret2 in the example above. 
 For "header" auth, the specified header values will be set for the download request.
 You can also specifiy an alternative ULR for the package in the auth JSON file, so you can change the original download URL from your package recipe (e.g. if you do not want to include the final download URL in the public ioly recipe).
+
+So, as a vendor, you can just send your customer a custom "vendor_name.json" file, containing auth information / login data for the modules the customer has bought, and the customer can copy this license file to the "auth/" subfolder in the ioly directory. The implementation how the download is handled / secured is totally up to you, you can simply use a .htcaccess file for basic auth e.g.!
 
 ##More examples
 Using single mapping file ...

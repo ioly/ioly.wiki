@@ -207,7 +207,8 @@ Using more module versions ...
               	{
                   	"src": "source/modules/oe/",
                   	"dest": "modules/oe/"
-              }
+                }
+              ]
           },
           "1.1.0": {
               "project": "https://github.com/OXID-eSales/mobile_theme/tree/b-1.1",

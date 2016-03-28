@@ -138,7 +138,7 @@ As you can see, you can use three different auth types, "basic", "token" or "hea
 For "header" auth, the specified header values will be set for the download request.
 You can also specifiy an alternative ULR for the package in the auth JSON file, so you can change the original download URL from your package recipe (e.g. if you do not want to include the final download URL in the public ioly recipe).
 
-So, as a vendor, you can just send your customer a custom "vendor_name.json" file, containing auth information / login data for the modules the customer has bought, and the customer can copy this license file to the "auth/" subfolder in the ioly directory. The implementation how the download is handled / secured is totally up to you, you can simply use a .htcaccess file for basic auth e.g.!
+So, as a vendor, you can just send your customer a custom "vendor_name.json" file, containing auth information / login data for the modules the customer has bought, and the customer can copy this license file to the "auth/" subfolder in the ioly directory. The implementation how the download is handled / secured is totally up to you, you can simply use a .htcaccess file for basic auth or link to a PHP script which is evaluating the request or header parameters and then serves the ZIP file e.g.!
 
 ##More examples
 Using single mapping file ...

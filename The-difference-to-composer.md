@@ -4,7 +4,9 @@ In short, ioly and composer seem to go in the same direction, but if you play ar
 * ioly offers a global registry with all general, public packages in one place ("ioly cookbook", which is basically a ZIP file containing JSON "recipes"), which everybody can extend via public merge requests
 * you can use or add your own or any other publicly available "cookbooks", too... or just use you own, company-intern, private cookbook only!
 * for ioly, none of the packages you'd like to add to a "cookbook", needs to have any meta information, like a composer.json or anything - any file, preferably (but not limited to) ZIP can be added as a recipe. So no need for additional work for the package author or anybody else, just add a JSON recipe to a "ioly cookbook" providing where the package is located (e.g. a ZIP URL) and how and where to extract it - done!
+* anybody can add a recipe for any available file on the internet, not only the authors of a package
 * ioly can extract the ZIP contents however you like, you can copy different contents to different locations, skip folders in the zip etc. - so it is much more flexible than the "composer-installer" addon e.g.
+* you can even install ioly via Composer and use it :)
 
 ## Why not use Composer?
 A lot of people ask this question after only seeing the main repository (https://github.com/ioly/ioly), which only really details the ioly-Core-PHP File. ioly gets a lot more interesting when it is used within in other modules, for example with the ioly OXID Connector: https://github.com/ioly/ioly/tree/connector-oxid, which gives administrators a GUI on top  of ioly which, for example, could only show packages relevant to OXID, or could check extra things that composer doesn't check, e.g. OXID version, Zend, etc. etc..
